@@ -1,0 +1,89 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+% moderncv themes
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+
+% character encoding
+\usepackage[utf8]{inputenc}
+
+% adjust the page margins
+\usepackage[scale=0.75]{geometry}
+
+% personal data
+\name{Your}{Name}
+\title{Your Title}
+\address{Your Street}{Your City, ZIP}{Your Country}
+\phone[mobile]{+1~(234)~567~890}
+\phone[fixed]{+2~(345)~678~901}
+\email{your.email@example.com}
+\homepage{www.yourwebsite.com}
+\social[linkedin]{yourlinkedin}
+\social[github]{yourgithub}
+\photo[64pt][0.4pt]{picture}
+\quote{Some quote}
+
+\begin{document}
+
+\makecvtitle
+
+\section{Education}
+\cventry{2015--2019}{Degree}{Institution}{City}{\textit{Grade}}{Description}
+\cventry{2012--2015}{Degree}{Institution}{City}{\textit{Grade}}{Description}
+
+\section{Master thesis}
+\cvitem{title}{\emph{Title}}
+\cvitem{supervisors}{Supervisors}
+\cvitem{description}{Short thesis abstract}
+
+\section{Experience}
+\subsection{Professional}
+\cventry{2020--Present}{Job Title}{Company}{Location}{}{
+\begin{itemize}
+\item Achievement or responsibility
+\item Achievement or responsibility
+\item Achievement or responsibility
+\end{itemize}}
+
+\cventry{2019--2020}{Job Title}{Company}{Location}{}{
+\begin{itemize}
+\item Achievement or responsibility
+\item Achievement or responsibility
+\end{itemize}}
+
+\subsection{Miscellaneous}
+\cventry{2018--2019}{Position}{Organization}{Location}{}{Description}
+
+\section{Skills}
+\cvitem{Programming}{Python, Java, C++, JavaScript}
+\cvitem{Technologies}{Docker, Kubernetes, AWS, Git}
+\cvitem{Languages}{English (fluent), Spanish (intermediate)}
+
+\section{Projects}
+\cvitem{Project 1}{Brief description of your project and technologies used}
+\cvitem{Project 2}{Brief description of your project and technologies used}
+
+\section{Certifications}
+\cvitem{2023}{Certification Name, Issuing Organization}
+\cvitem{2022}{Certification Name, Issuing Organization}
+
+\section{Awards and Honors}
+\cvitem{2021}{Award Name, Awarding Organization}
+\cvitem{2020}{Award Name, Awarding Organization}
+
+\section{Publications}
+\cvitem{2023}{Author(s), \emph{Title of Publication}, Conference/Journal Name}
+
+\section{Interests}
+\cvitem{hobby 1}{Description}
+\cvitem{hobby 2}{Description}
+\cvitem{hobby 3}{Description}
+
+\section{References}
+\begin{cvcolumns}
+  \cvcolumn{Category 1}{\begin{itemize}\item Person 1\item Person 2\end{itemize}}
+  \cvcolumn{Category 2}{Person 3}
+  \cvcolumn{Category 3}{\begin{itemize}\item Person 4\item Person 5\end{itemize}}
+\end{cvcolumns}
+
+\end{document}
