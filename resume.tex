@@ -1,0 +1,98 @@
+\documentclass[11pt, a4paper]{awesome-cv}
+
+% === GENERAL CONFIGURATION ===
+\usepackage{graphicx}
+\geometry{left=1.4cm, top=1.4cm, right=1.4cm, bottom=1.4cm}
+\fontdir[fonts/]
+
+% === THEME COLORS ===
+\definecolor{awesome}{HTML}{000000}
+\colorlet{awesome}{black}
+\setbool{acvSectionColorHighlight}{false}
+\renewcommand{\acvHeaderSocialSep}{\quad|\quad}
+
+% === PERSONAL INFORMATION ===
+\name{Rodrigo}{Correia}
+\position{Computer Science and Engineering Student}
+\address{Instituto Superior Técnico — Lisbon, Portugal}
+\email{rodrigo.mendes.correia@tecnico.ulisboa.pt}
+\mobile{+351 964 139 648}
+\linkedin{rodrigomencorreia}
+\github{rodrigocorreiaist}
+
+% === CLEANER SECTION STYLE (KEEPS LINES, FIXED SPACING) ===
+\makeatletter
+\renewcommand*{\cvsection}[1]{%
+  \vspace{0.5em}%
+  \par\noindent%
+  {\color{black!40}\rule{\textwidth}{0.4pt}}\par\vspace{0.2em}%
+  {\large\bfseries #1}\par%
+  \vspace{0.3em}%
+}
+\makeatother
+
+\begin{document}
+
+% === HEADER ===
+\makecvheader[C]
+
+% IST logo (top-right)
+\begin{flushright}
+  \vspace{-3.2cm}
+  \includegraphics[height=2.2cm]{ist_logo.png}
+\end{flushright}
+\vspace{-1cm}
+
+% === PROFILE ===
+\cvsection{Profile}
+\vspace{-0.3em}
+Computer Science and Engineering student at Instituto Superior Técnico.  
+Communicative, proactive and highly motivated to work and to continue learning. Strong foundations in systems, databases and low‑level programming; experienced in project development, testing and collaborative workflows.
+
+% === EXPERIENCE ===
+\cvsection{Experience}
+\vspace{-0.3em}
+
+\cvevent{\textbf{Student Mentor} — Instituto Superior Técnico - }{Lisbon, }{Sep 2024 -- Present}{}
+\vspace{-0.5em}
+\begin{itemize}
+  \item Welcomed new students, introducing them to the campus, student life, and IST's culture.
+  \item Organized integration activities to promote engagement among students.
+\end{itemize}
+\vspace{-0.3em}
+
+\cvevent{\textbf{Volunteer} — Ronald McDonald Children's Foundation - }{Lisbon, }{May 2024 -- Oct 2024}{}
+\vspace{-0.5em}
+\begin{itemize}
+  \item Organized and led recreational activities for hospitalized children and young people.
+  \item Assisted families in learning about and using the foundation's resources.
+\end{itemize}
+\vspace{-0.3em}
+
+\cvevent{\textbf{Global Management Challenge } — Representing EDP \& Instituto Superior Técnico - }{ Portugal}{}{}
+\vspace{-0.5em}
+\begin{itemize}
+  \item Represented EDP and IST in a national business strategy competition simulating real-world corporate management.
+  \item Collaborated in a multidisciplinary team focusing on strategic decision-making and performance optimization.
+\end{itemize}
+
+% === PROJECTS ===
+\cvsection{Projects}
+\vspace{-0.3em}
+\begin{itemize}
+  \item \textbf{Event Booking Server (TCP/UDP)} — C, Socket Programming, Concurrency:  Implemented a multi‑protocol client‑server system serving both UDP (authentication \& queries) and TCP (event management \& file transfer) on a single port; featured fork‑per‑connection concurrency, file‑based persistence, and robust I/O handling with input validation for user authentication, event lifecycle and seat reservations. 
+  \item \textbf{Veterinary Hotel Management System} — Java, OOP, MVC:  Delivered an object‑oriented Java application for bookings, client and animal records, and billing with transactional workflows and tests, reducing manual handling time by $\approx$\textbf{80\%}. 
+  \item \textbf{Aviation Management System (Airline Database)} — Python, PostgreSQL, Jupyter, SQL:  Designed a normalized relational schema and ETL/analysis pipeline for airline ticket sales and operations, implemented analytics and optimized queries to achieve up to \textbf{5$\times$} faster analytical queries. 
+  \item \textbf{Persistent Concurrent Key‑Value Store (ist\_kvs)} — C, Concurrency, Persistence: Implemented a persistent KVS with write‑ahead logging, concurrency control and recovery routines, improving concurrent throughput by $\sim$\textbf{3$\times$}. 
+  \item \textbf{RISC‑V Assembly Optimization Project} — Assembly (RISC‑V), Low‑level Optimization: Developed and optimized assembly routines, reduced instruction counts and achieved up to \textbf{2$\times$} speed‑ups on targeted algorithms. 
+\end{itemize}
+
+% === SKILLS ===
+\cvsection{Skills}
+\vspace{-0.3em}
+
+\cvskill{Programming}{Python, C, C++, Java, SQL, HTML/CSS, JavaScript, Ripes, PostgreSQL}
+\cvskill{Tools}{Git, VS Code, Figma, LaTeX, Linux, Windows, Darktable, Bruno, Wireshark}
+\cvskill{Soft Skills}{Problem Solving, Communication, Teamwork, Organization}
+
+\end{document}
