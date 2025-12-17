@@ -23,6 +23,8 @@ cleanall: clean
 
 # View the PDF (works on systems with xdg-open)
 view: $(MAIN).pdf
-	xdg-open $(MAIN).pdf 2>/dev/null || open $(MAIN).pdf 2>/dev/null || echo "Please open $(MAIN).pdf manually"
+	xdg-open $(MAIN).pdf 2>/dev/null || \
+		open $(MAIN).pdf 2>/dev/null || \
+		echo "Please open $(MAIN).pdf manually"
 
 .PHONY: all clean cleanall view
